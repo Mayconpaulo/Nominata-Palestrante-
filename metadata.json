@@ -1,0 +1,6 @@
+{
+  "name": "1º BI MEC (ES) — Gerador de Placa",
+  "description": "Aplicativo web PWA 100% offline para gerar artes metálicas centralizadas com posto e nome sobre o brasão do 1º BI MEC (ES), com exportação em PNG de alta resolução e modo apresentação em tela cheia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
