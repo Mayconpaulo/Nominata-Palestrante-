@@ -36,7 +36,7 @@ export const EXPORT_DIMENSIONS: RenderDimensions = {
   height: 2160,
 };
 
-export const BACKDROP_URL = '/brasao-fundo.jpg';
+export const BACKDROP_URL = './brasao-fundo.jpg';
 
 let cachedBackdropPromise: Promise<HTMLImageElement> | null = null;
 

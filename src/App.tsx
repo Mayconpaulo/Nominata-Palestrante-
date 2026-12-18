@@ -278,7 +278,7 @@ export default function App() {
         <div className="mx-auto flex h-14 w-full max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3 min-w-0">
             <img
-              src="/pwa-192x192.png"
+              src="./pwa-192x192.png"
               alt="Brasão 1º BI MEC (ES)"
               referrerPolicy="no-referrer"
               className="h-8 w-8 rounded-md object-cover shrink-0 border border-[#c69f5d]/30"
